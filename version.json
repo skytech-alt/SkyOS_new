@@ -1,8 +1,8 @@
 {
   "version": "1.0.0.6",
   "release_date": "19.12.2026",
-  "file_size": "1.2 ГБ (Live-ISO)",
-  "download_url": "https://sky-os.ru",
+  "file_size": "1.7 ГБ (Live-ISO)",
+  "download_url": "https://github.com/skytech-alt/SkyOS_new/releases/download/v1.0.0.6/SkyOS.iso",
   "raw_py_url": "https://githubusercontent.com",
   "changelog": [
     "Полноценный загрузочный образ SkyOS Live-ISO (64-bit) с установкой на диск",
