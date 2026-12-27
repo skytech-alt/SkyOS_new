@@ -1,13 +1,13 @@
 {
-  "version": "1.0.0.8",
+  "version": "1.0.0.9",
   "release_date": "27.12.2026",
   "file_size": "1.7 ГБ (Live-ISO)",
   "download_url": "https://github.com/skytech-alt/SkyOS_new/releases/download/v1.0.0.6/SkyOS.iso",
   "raw_py_url": "https://raw.githubusercontent.com/skytech-alt/SkyOS_source/refs/heads/main/SkyOS.py",
   "changelog": [
-    "Добавлена кнопка '🦊 Firefox' в браузер для 100% входа в Google-аккаунты",
-    "Умный терминал: поддержка любых системных команд Linux (sudo, apt, ping)",
-    "Добавлена запись видео с экрана ('🎥 Запись экрана' в меню Пуск)",
-    "Добавлен менеджер истории буфера обмена ('📋' в трее)"
+    "Умный OAuth-мост в браузере: вход через Firefox с автовозвратом callback-ссылки в SkyOS Browser",
+    "Быстрый поиск 'Spotlight' по приложениям, файлам и интернету (кнопка 🔍 или Ctrl+Space)",
+    "Улучшенный установщик на диск с автоопределением носителя и разделом сохранения данных (persistence)",
+    "Умный bash-терминал, запись видео с экрана (🎥) и история буфера обмена (📋)"
   ]
 }
