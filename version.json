@@ -1,15 +1,12 @@
 {
-  "version": "1.0.1.2",
+  "version": "1.0.1.3",
   "release_date": "27.12.2026",
-  "file_size": "1.7 ГБ (Live-ISO)",
-  "download_url": "https://github.com/skytech-alt/SkyOS_new/releases/download/v1.0.0.6/SkyOS.iso",
-  "raw_py_url": "https://raw.githubusercontent.com/skytech-alt/SkyOS_source/refs/heads/main/SkyOS.py",
+  "file_size": "1.7 ГБ (Live-ISO) / 135 КБ (OTA)",
+  "download_url": "https://github.com",
+  "raw_py_url": "https://githubusercontent.com",
   "changelog": [
-    "Чистый запуск Firefox ESR для Google-аккаунтов и OAuth без сбоев HTTPS",
-    "Живой HUD-виджет мониторинга CPU и RAM на рабочем столе",
-    "Липкие заметки-стикеры на рабочий стол с сохранением на флешку/диск",
-    "Встроенный ZIP-архиватор в контекстном меню Файлового менеджера",
-    "Генератор криптостойких паролей и быстрый переключатель тем (🌙/☀️) в трее",
-    "Быстрый поиск Spotlight (Ctrl+Space), умный bash-терминал и запись экрана"
+    "Исправлена ошибка PEP 668 (externally-managed-environment) при установке Python-пакетов при старте и в терминале",
+    "Исключены Windows-специфичные библиотеки (pycaw, comtypes) из автоустановки на Linux",
+    "Все возможности 1.0.1.2: HUD-монитор, стикеры, ZIP-архиватор, генератор паролей и Firefox OAuth"
   ]
 }
