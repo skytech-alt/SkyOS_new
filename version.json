@@ -1,16 +1,13 @@
 {
-  "version": "1.0.0.6",
-  "release_date": "19.12.2026",
+  "version": "1.0.0.7",
+  "release_date": "27.12.2026",
   "file_size": "1.7 ГБ (Live-ISO)",
   "download_url": "https://github.com/skytech-alt/SkyOS_new/releases/download/v1.0.0.6/SkyOS.iso",
-  "raw_py_url": "https://githubusercontent.com",
+  "raw_py_url": "https://raw.githubusercontent.com/skytech-alt/SkyOS_source/refs/heads/main/SkyOS.py",
   "changelog": [
-    "Полноценный загрузочный образ SkyOS Live-ISO (64-bit) с установкой на диск",
-    "Встроенные драйверы и прошивки для Wi-Fi, Bluetooth и видеокарт",
-    "Новый расширенный магазин приложений SkyOS-market-of-exe с поддержкой папок",
-    "Браузер на Chromium с поддержкой JS, куки, загрузок и веб-уведомлений",
-    "Просмотрщик PDF, фоторедактор (поворот, обрезка, ресайз) и скриншоты",
-    "Менеджеры Wi-Fi (nmcli), Bluetooth (bluetoothctl) и индикатор батареи/яркости",
-    "Удалён устаревший менеджер пакетов .sop"
+    "Улучшена совместимость встроенного браузера с авторизацией Google",
+    "Добавлен авто-индикатор раскладки EN/RU и OSD-ползунок громкости",
+    "Исправлено сохранение сессий браузера, обоев и Wi-Fi на флешку",
+    "Исправлен перезапуск системы после установки OTA-обновлений"
   ]
 }
