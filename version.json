@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0.9",
+  "version": "1.0.1.0",
   "release_date": "27.12.2026",
   "file_size": "1.7 ГБ (Live-ISO)",
-  "download_url": "https://github.com/skytech-alt/SkyOS_new/releases/download/v1.0.0.6/SkyOS.iso",
+  "download_url": "https://github.com",
   "raw_py_url": "https://raw.githubusercontent.com/skytech-alt/SkyOS_source/refs/heads/main/SkyOS.py",
   "changelog": [
-    "Умный OAuth-мост в браузере: вход через Firefox с автовозвратом callback-ссылки в SkyOS Browser",
+    "Новый сетевой OAuth-прокси (127.0.0.1): мгновенный перехват callback после входа через Google в Firefox и возврат в SkyOS Browser",
     "Быстрый поиск 'Spotlight' по приложениям, файлам и интернету (кнопка 🔍 или Ctrl+Space)",
     "Улучшенный установщик на диск с автоопределением носителя и разделом сохранения данных (persistence)",
     "Умный bash-терминал, запись видео с экрана (🎥) и история буфера обмена (📋)"
