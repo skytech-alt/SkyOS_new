@@ -1,12 +1,12 @@
 {
-  "version": "1.0.1.3",
+  "version": "1.0.1.4",
   "release_date": "27.12.2026",
   "file_size": "1.7 ГБ (Live-ISO) / 135 КБ (OTA)",
   "download_url": "https://github.com",
   "raw_py_url": "https://raw.githubusercontent.com/skytech-alt/SkyOS_source/refs/heads/main/SkyOS.py",
   "changelog": [
-    "Исправлена ошибка PEP 668 (externally-managed-environment) при установке Python-пакетов при старте и в терминале",
-    "Исключены Windows-специфичные библиотеки (pycaw, comtypes) из автоустановки на Linux",
-    "Все возможности 1.0.1.2: HUD-монитор, стикеры, ZIP-архиватор, генератор паролей и Firefox OAuth"
+    "Подключено быстрое зеркало PyPI (skyos-pypi-mirror.onrender.com/simple/) для установки библиотек при старте и в терминале",
+    "Исправлено зависание окна установки зависимостей при медленном соединении",
+    "Улучшена работа встроенного терминала с pip install и системными командами"
   ]
 }
